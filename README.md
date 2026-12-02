@@ -33,10 +33,10 @@ Trabajo con HTML, CSS y JavaScript, uso Git y GitHub en cada proyecto y me apoyo
       <p><a href="https://nivorakk.github.io/Manicura_WEB/"><b>Ver la web</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/Nivorakk/Manicura_WEB">Ver el código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nivorakk.github.io/app-gastos-personales/"><img src="img/cuentas-del-mes.png" alt="App Cuentas del mes"></a>
-      <h3>Cuentas del mes</h3>
-      <p>App para llevar las cuentas de casa mes a mes: ingresos de cada persona, ahorro en euros o en porcentaje, gastos por categoría y quién debe a quién según lo que aporta cada uno. Sin servidor: los datos se quedan en el navegador.</p>
-      <p><a href="https://nivorakk.github.io/app-gastos-personales/"><b>Ver la web</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/Nivorakk/app-gastos-personales">Ver el código</a></p>
+      <a href="https://nivorakk.github.io/cuentas-claras/"><img src="img/cuentas-claras.png" alt="App Cuentas claras"></a>
+      <h3>Cuentas claras</h3>
+      <p>App para llevar las cuentas de casa mes a mes: ahorro primero, gastos con fecha y categoría, gastos hormiga y consejos con tus propios números. Usa Google Sheets como base de datos, con una API propia, para que varias personas compartan los mismos datos desde su móvil.</p>
+      <p><a href="https://nivorakk.github.io/cuentas-claras/"><b>Ver la web</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/Nivorakk/cuentas-claras">Ver el código</a></p>
     </td>
   </tr>
 </table>
