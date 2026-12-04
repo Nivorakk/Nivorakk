@@ -39,6 +39,14 @@ Trabajo con HTML, CSS y JavaScript, uso Git y GitHub en cada proyecto y me apoyo
       <p><a href="https://nivorakk.github.io/cuentas-claras/"><b>Ver la web</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/Nivorakk/cuentas-claras">Ver el código</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Nivorakk/nivorak-recordatorios"><img src="img/nivorak-recordatorios.png" alt="App nivorak recordatorios"></a>
+      <h3>nivorak recordatorios</h3>
+      <p>App de escritorio para Windows que organiza tareas, reuniones y entregas por prioridad y las conecta con el calendario de Outlook. Una automatización en Cloudflare manda cada mañana la agenda por Telegram y cada domingo, el resumen de la semana.</p>
+      <p><a href="https://github.com/Nivorakk/nivorak-recordatorios"><b>Ver el código</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <sub>Todos los proyectos muestran datos ficticios de ejemplo.</sub>
