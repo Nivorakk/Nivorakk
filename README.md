@@ -46,6 +46,12 @@ Trabajo con HTML, CSS y JavaScript, uso Git y GitHub en cada proyecto y me apoyo
       <p>App de escritorio para Windows que organiza tareas, reuniones y entregas por prioridad y las conecta con el calendario de Outlook. Una automatización en Cloudflare manda cada mañana la agenda por Telegram y cada domingo, el resumen de la semana.</p>
       <p><a href="https://github.com/Nivorakk/nivorak-recordatorios"><b>Ver el código</b></a></p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Nivorakk/clinica-transferencias"><img src="img/transferencias-clinica.png" alt="App Transferencias Clínica"></a>
+      <h3>Transferencias Clínica</h3>
+      <p>App web para una clínica de psicología real: registra las transferencias de los pacientes, archiva los justificantes y calcula el saldo de cada paciente mes a mes. Con historial de cambios, papelera, roles y resumen en PDF. Hecha con Cloudflare Workers, D1 y R2, e instalable en Windows y Mac.</p>
+      <p><a href="https://github.com/Nivorakk/clinica-transferencias"><b>Ver el código</b></a></p>
+    </td>
   </tr>
 </table>
 
